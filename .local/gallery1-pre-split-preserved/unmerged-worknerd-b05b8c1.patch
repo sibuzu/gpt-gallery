@@ -1,0 +1,75 @@
+From b05b8c16424a040898d29bfd504b69c6bf90b88f Mon Sep 17 00:00:00 2001
+From: worknerd <mingshing.su@gmail.com>
+Date: Mon, 30 Nov 2026 07:55:05 +0000
+Subject: [PATCH] =?UTF-8?q?=E5=8C=AF=E5=85=A5=E4=B8=89=E5=80=8B=E5=88=86?=
+ =?UTF-8?q?=E4=BA=AB=E9=80=A3=E7=B5=90=E8=87=B3=20Gallery1=20Dress?=
+ =?UTF-8?q?=E3=80=8C=E6=B0=B4=E6=99=B6=E5=B9=BB=E5=BD=A9=E3=80=8D=20(subag?=
+ =?UTF-8?q?ent=201/1)?=
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+---
+ .../20261130-shui-jing-huan-cai-attempt.json  | 50 +++++++++++++++++++
+ 1 file changed, 50 insertions(+)
+ create mode 100644 imports/20261130-shui-jing-huan-cai-attempt.json
+
+diff --git a/imports/20261130-shui-jing-huan-cai-attempt.json b/imports/20261130-shui-jing-huan-cai-attempt.json
+new file mode 100644
+index 0000000..373581c
+--- /dev/null
++++ b/imports/20261130-shui-jing-huan-cai-attempt.json
+@@ -0,0 +1,50 @@
++{
++  "category": "Dress",
++  "basename": "水晶幻彩",
++  "attemptedAt": "2026-11-30T07:54:06+00:00",
++  "status": "blocked_source_access",
++  "selection": "從最後一張依序向前比對 Gallery1 SHA-256，於首次命中時停止，按來源原順序匯入邊界後的新圖。",
++  "accessEvidence": {
++    "directDownload": "curl (6): Could not resolve host: chatgpt.com",
++    "sharePage": "可讀頁面只顯示「看看這段對話」。",
++    "shareJson": "讀取工具辨識為 application/json，但未提供任何內容。"
++  },
++  "sources": [
++    {
++      "sourceOrder": 1,
++      "source": "https://chatgpt.com/share/6b0d2aa4-486c-83ee-97ad-11fe481590f7",
++      "shareId": "6b0d2aa4-486c-83ee-97ad-11fe481590f7",
++      "status": "blocked_source_access",
++      "sourceImageCount": null,
++      "checkedIndices": [],
++      "boundary": null,
++      "assumedExistingPrefixCount": null,
++      "addedFiles": [],
++      "promptStatus": "unavailable_with_source"
++    },
++    {
++      "sourceOrder": 2,
++      "source": "https://chatgpt.com/share/6b0d2aef-ec40-83ec-a987-d501498e01f9",
++      "shareId": "6b0d2aef-ec40-83ec-a987-d501498e01f9",
++      "status": "blocked_source_access",
++      "sourceImageCount": null,
++      "checkedIndices": [],
++      "boundary": null,
++      "assumedExistingPrefixCount": null,
++      "addedFiles": [],
++      "promptStatus": "unavailable_with_source"
++    },
++    {
++      "sourceOrder": 3,
++      "source": "https://chatgpt.com/share/6b0d2aab-0ba8-83ee-a7af-bc7a784bc429",
++      "shareId": "6b0d2aab-0ba8-83ee-a7af-bc7a784bc429",
++      "status": "blocked_source_access",
++      "sourceImageCount": null,
++      "checkedIndices": [],
++      "boundary": null,
++      "assumedExistingPrefixCount": null,
++      "addedFiles": [],
++      "promptStatus": "unavailable_with_source"
++    }
++  ]
++}
+-- 
+2.43.0
+
