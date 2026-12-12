@@ -41,3 +41,5 @@ wn report --project PROJECT_ID --title '專案狀態通報' \
 - Gallery 2 更新前，先讀取 [Gallery 2 更新規則](sites/gallery2/UPDATE_RULES.md)，並遵循其目錄內的 `AGENTS.md`。
 - 使用者在對話中的最新指示優先於文件。新增或修正持續適用的更新要求時，同步更新對應規則文件。
 - 使用者要求 `commit all and push` 時，檢查各 repository 的狀態，在有變更的 repository 分別提交並推送；完成後確認遠端與本地 HEAD 一致。
+
+- 各 Gallery 建置時維護 `latest.webp` 與 `latest-manifest.json`，供主 Gallery 以固定網址顯示最新圖片；圖庫新增圖片後須執行建置，並在該獨立 repository 一起提交更新後的清單。Gallery 1、5 依加入時間排序；Gallery 2、3、4 的同批新增圖依檔名固定擇一。
