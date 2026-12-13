@@ -43,3 +43,5 @@ wn report --project PROJECT_ID --title '專案狀態通報' \
 - 使用者要求 `commit all and push` 時，檢查各 repository 的狀態，在有變更的 repository 分別提交並推送；完成後確認遠端與本地 HEAD 一致。
 
 - 各 Gallery 建置時維護 `latest.webp` 與 `latest-manifest.json`，供主 Gallery 以固定網址顯示最新圖片；圖庫新增圖片後須執行建置，並在該獨立 repository 一起提交更新後的清單。Gallery 1、5 依加入時間排序；Gallery 2、3、4 的同批新增圖依檔名固定擇一。
+
+- 主 Gallery 封面從各 Gallery 的 `latest-manifest.json` 隨機選圖；各站建置時須保持清單同步，並保留清單的跨來源讀取設定。
